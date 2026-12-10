@@ -1,6 +1,15 @@
+"""The Empty Restore — a make.fun competition entry.
+
+Writes a one-sentence developer horror story to /output/entry.txt.
+The story must be 1-200 characters, matching the competition gate.
+"""
+
 from pathlib import Path
 
 ENTRY = "The backup passed every night for a year; when we finally restored it, it contained 365 copies of the same empty folder."
+
+# Competition gate: entry.txt must hold 1-200 characters of non-blank text.
+assert 1 <= len(ENTRY) <= 200, f"ENTRY must be 1-200 characters, got {len(ENTRY)}"
 
 
 def main() -> None:
